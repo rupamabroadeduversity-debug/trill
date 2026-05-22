@@ -1,0 +1,18 @@
+<svg width="600" height="720" viewBox="0 0 600 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="720" rx="40" fill="#101016"/>
+  <rect x="28" y="28" width="544" height="664" rx="32" fill="url(#bg)"/>
+  <circle cx="474" cy="150" r="116" fill="#22D3EE" fill-opacity="0.12"/>
+  <circle cx="136" cy="546" r="152" fill="#8B5CF6" fill-opacity="0.18"/>
+  <circle cx="300" cy="336" r="140" stroke="#F8F5F2" stroke-width="14"/>
+  <path d="M220 336C240 300 264 282 292 282C320 282 344 300 364 336C344 372 320 390 292 390C264 390 240 372 220 336Z" stroke="#D4A373" stroke-width="10"/>
+  <path d="M226 336H358" stroke="#EC4899" stroke-width="8" stroke-linecap="round"/>
+  <path d="M250 308C262 320 274 326 286 326C298 326 310 320 322 308" stroke="#F8F5F2" stroke-width="8" stroke-linecap="round"/>
+  <text x="72" y="600" fill="#F8F5F2" font-family="Arial Black, Arial, sans-serif" font-size="54" letter-spacing="-2">PASTA &amp; SNACKS</text>
+  <text x="72" y="652" fill="#C5F5FF" font-family="Arial, sans-serif" font-size="20" letter-spacing="6">COMFORT TRACKS</text>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="560" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17171C"/>
+      <stop offset="1" stop-color="#11131A"/>
+    </linearGradient>
+  </defs>
+</svg>
